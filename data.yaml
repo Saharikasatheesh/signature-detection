@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 1
+names: ['Doc Verif - v3 2023-11-01 12-26pm']
+
+roboflow:
+  workspace: sign-8hq4g
+  project: sign-i0gq0
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/sign-8hq4g/sign-i0gq0/dataset/1
